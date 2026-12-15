@@ -72,6 +72,6 @@ mcp_servers:
     url: https://toolkit-mcp.agreeablesand-310c38a5.swedencentral.azurecontainerapps.io/mcp
 plugin_name: AI4comms Deliverables
 plugin_slug: ai4comms
-provider_targets: openai,codex,claude,cursor,copilot,vscode,kiro,gemini
+provider_targets: openai,codex,claude,cursor,copilot,vscode,kiro
 repo_slug: ai4comms-plugin
 version: 0.1.0
