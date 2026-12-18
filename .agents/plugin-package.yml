@@ -8,7 +8,7 @@ schema_version: 1
 identity:
   name: ai4comms
   display_name: AI4comms
-  version: 0.4.73
+  version: 0.4.74
   description: Plugin for AI4comms branded deliverables
   author:
     name: stromy-org
@@ -31,6 +31,7 @@ targets:
 - copilot
 - vscode
 - kiro
+- antigravity
 portable_capabilities:
   plugin-workflows:
     summary: Workflows authored for this plugin and shipped inside it
