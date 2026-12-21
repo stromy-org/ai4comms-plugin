@@ -8,7 +8,7 @@ schema_version: 1
 identity:
   name: ai4comms
   display_name: AI4comms
-  version: 0.4.75
+  version: 0.4.80
   description: Plugin for AI4comms branded deliverables
   author:
     name: stromy-org
@@ -40,19 +40,19 @@ portable_capabilities:
   dutch-government-research:
     summary: Dutch government, parliament and legislation research
     skills:
-    - nl-accountability
-    - nl-dossier-tracker
     - nl-eu-transposition
-    - nl-evidence-grounding
     - nl-gov-data
     - nl-guide
     - nl-horizon-scan
     - nl-issue-framing
-    - nl-monitor
     - nl-parliamentary-positioning
     - nl-policy-legislative-landscape
     - nl-tensions
     - nl-dossier-brief
+    - nl-commitment-scorecard
+    - nl-bill-passage-forecast
+    - nl-claim-check
+    - nl-policy-alerts
     mcp_servers:
     - nl-gov-data
   eu-gov-data-workflows:
@@ -82,18 +82,19 @@ portable_capabilities:
       brand
     skills:
     - format-prepare-document
-    - format-html-hd
     - format-pptx
     - format-docx
     - format-pdf
-    - format-pdf-hd
     - format-xlsx
     - format-diagram
     - format-chart
     - format-motion
-    - format-video-hd
     - format-guide
     - format-i18n
+    - format-html-slide-deck
+    - format-branded-pdf
+    - format-explainer-video
+    - format-project-record
     mcp_servers:
     - stromy-format
   toolkit-workflows:
@@ -107,15 +108,11 @@ portable_capabilities:
 skills:
   include:
   - getting-started
-  - nl-accountability
-  - nl-dossier-tracker
   - nl-eu-transposition
-  - nl-evidence-grounding
   - nl-gov-data
   - nl-guide
   - nl-horizon-scan
   - nl-issue-framing
-  - nl-monitor
   - nl-parliamentary-positioning
   - nl-policy-legislative-landscape
   - nl-tensions
@@ -131,16 +128,13 @@ skills:
   - asset-editor
   - asset-feedback
   - format-prepare-document
-  - format-html-hd
   - format-pptx
   - format-docx
   - format-pdf
-  - format-pdf-hd
   - format-xlsx
   - format-diagram
   - format-chart
   - format-motion
-  - format-video-hd
   - format-guide
   - format-i18n
   - asset-guide
@@ -148,6 +142,14 @@ skills:
   - kit-proposal
   - kit-prospect-contact
   - kit-guide
+  - nl-commitment-scorecard
+  - nl-bill-passage-forecast
+  - nl-claim-check
+  - nl-policy-alerts
+  - format-html-slide-deck
+  - format-branded-pdf
+  - format-explainer-video
+  - format-project-record
   provider_extras:
   - skill: format-workspace-cowork
     providers:
@@ -155,12 +157,6 @@ skills:
     capability: cowork-workspace
     reason: Co-edits SharePoint workspace artifacts through workspace-scoped tools that exist only in
       a Cowork workspace session.
-  - skill: format-workspace-memory
-    providers:
-    - claude
-    capability: cowork-workspace
-    reason: Reads and writes the client's SharePoint workspace record through workspace-scoped tools that
-      exist only in a Cowork workspace session.
 marketplace:
   name: ai4comms-marketplace
   repository: https://github.com/stromy-org/ai4comms-marketplace
