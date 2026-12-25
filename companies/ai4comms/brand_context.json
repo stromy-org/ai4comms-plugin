@@ -286,6 +286,11 @@
       "Accent sage used as fill color or background wash — accent is a hairline/indicator signal only",
       "Multiple typeface families — single-typeface constraint is a deliberate discipline, not a gap"
     ],
+    "authoredMotifs": [
+      "Sage hairline rule (1px, 64px wide, #9EC187) under section overlines",
+      "Header gradient (linear-gradient(135deg, #F8FAFC 0%, #ECECEC 100%)) on page/section openers",
+      "Canopy (#15311A) as the mandatory dark-section background when dark contrast is required"
+    ],
     "visual_grammar": {
       "backgrounds": {
         "status": "approved",
@@ -2530,6 +2535,6 @@
       "photo"
     ],
     "images_count": 39,
-    "sha256": "8b05596b69563221a7427b5589f84e76ad7e7fab53dc3f337d2e2420c26442ac"
+    "sha256": "95ed63482d551b75b62b3675e1c9da305abdc8c6175109eb75154d62c0f375d4"
   }
 }
