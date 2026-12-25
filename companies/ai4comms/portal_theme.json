@@ -1,0 +1,32 @@
+{
+  "display_name": "AI4comms",
+  "colors": {
+    "primary": "#15311a",
+    "accent": "#7a9669",
+    "ink": "#1f1f1f",
+    "surface": "#ffffff",
+    "muted": "#4e4e4e"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Montserrat",
+      "fallback": "Century Gothic, Arial, sans-serif"
+    },
+    "body": {
+      "family": "Montserrat",
+      "fallback": "Century Gothic, Arial, sans-serif"
+    }
+  },
+  "logo": {
+    "light": {
+      "sha256": "eef1d8b2ee89872475dff4d5bfd25bbc849abfc61b23ed829ad4cedf0625799b",
+      "format": "svg"
+    },
+    "dark": {
+      "sha256": "ea70de6be754b5b5b06a367422ea05aac520048296b30e4eb98a26e0a2a6fe5f",
+      "format": "svg"
+    }
+  },
+  "radius": 12,
+  "accentDevice": "none"
+}
