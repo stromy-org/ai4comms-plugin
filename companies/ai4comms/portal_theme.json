@@ -2,6 +2,7 @@
   "display_name": "AI4comms",
   "colors": {
     "primary": "#15311a",
+    "accent": "#7a9669",
     "ink": "#1f1f1f",
     "surface": "#ffffff",
     "muted": "#4e4e4e"
