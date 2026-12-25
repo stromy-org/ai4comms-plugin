@@ -577,6 +577,15 @@
           }
         }
       }
+    },
+    "typography": {
+      "smallTitle": {
+        "face": "label",
+        "case": "uppercase",
+        "tracking": "0.12em",
+        "marker": "64px sage hairline rule (1px, #9EC187) below the overline",
+        "usage": "eyebrows/overlines above headings — Montserrat 600 caps pine + sage hairline"
+      }
     }
   },
   "surfaceExpression": {
@@ -2535,6 +2544,6 @@
       "photo"
     ],
     "images_count": 39,
-    "sha256": "95ed63482d551b75b62b3675e1c9da305abdc8c6175109eb75154d62c0f375d4"
+    "sha256": "791706fd5225cbb41a81e772a8c189573b51d158be3ef3b997657c3c2bf8d5c5"
   }
 }
