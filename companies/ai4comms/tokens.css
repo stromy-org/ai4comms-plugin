@@ -322,3 +322,18 @@
   --treatment-paper-soft-filter:        saturate(0.85) contrast(0.96) brightness(1.05);
   --treatment-paper-soft-grain:         0.03;
 }
+
+/* style tokens: generated from style_profile by brand_compile.py, never edited here */
+:root {
+  --style-radius-sm: 4px;
+  --style-radius-md: 12px;
+  --style-radius-lg: 12px;
+  --style-rule-weight: 1px;
+  --style-rule-style: solid;
+  --style-space-step: 12px;
+  --style-type-scale: 1.2;
+  --style-heading-weight: 700;
+  --style-heading-case: none;
+  --style-heading-tracking: 0em;
+  --style-shadow: none;
+}
