@@ -2017,7 +2017,8 @@
     },
     "rule": {
       "weight": 1,
-      "style": "solid"
+      "style": "solid",
+      "color": "#ECECEC"
     },
     "spacing": {
       "step": 12
@@ -2543,6 +2544,6 @@
       "photo"
     ],
     "images_count": 39,
-    "sha256": "c3c83054f4fa61bce2a151e3178f04b501563f3982ab9980ea0fc7b94ff80c06"
+    "sha256": "1e61e0b2bceb781b7c55c47cc48ade7605674d391edd6e63294797f0374f25e0"
   }
 }
